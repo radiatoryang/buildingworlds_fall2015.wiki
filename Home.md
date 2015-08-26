@@ -1,7 +1,7 @@
 CLASS SLACK: we will use this INSTEAD OF E-MAIL for all class communications https://buildingworlds-fa2015.slack.com/ (sign-up with your newschool.edu e-mail)
 
 TO TURN IN UNITY HOMEWORK:
-- **UPLOAD YOUR HOMEWORK (both fies, unity player file AND html) TO A WEB SERVER.** Talk to someone about getting an A server account (or whatever you do these days)... you can also host pages on Github, your repo becomes a webserver -- https://pages.github.com/ -- _anyway this is your responsibility to figure out and you should know how to do things on the internet by now_
+- **UPLOAD YOUR HOMEWORK (both files, unity player file AND html) TO A WEB SERVER.** Talk to someone about getting an A server account (or whatever you do these days)... you can also host pages on Github, your repo becomes a webserver -- https://pages.github.com/ -- _anyway this is your responsibility to figure out and you should know how to do things on the internet by now_
 - click the white-ish "Edit" button in the upper-right of this Home Page
 - scroll down, add your name and links in the right place
 - make sure your web player links to the HTML at a publicly-accessible location!!
