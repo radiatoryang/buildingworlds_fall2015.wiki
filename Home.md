@@ -14,3 +14,11 @@ for example:
 ***
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
+
+![](http://faculty.washington.edu/smcohen/320/platoscave.gif)
+# WEEK 1: CAVE ALLEGORY
+- watch https://www.youtube.com/watch?v=UQfRdl3GTw4 // read https://en.wikipedia.org/wiki/Allegory_of_the_Cave 
+- make sure you import default assets (in Unity: Assets > Import Package > Environment)
+- construct a cave allegory using the Unity terrain tool http://docs.unity3d.com/Manual/terrain-UsingTerrains.html (note that it CANNOT make caves; you'll have to construct some of it using cubes)
+- label each part of your diagram using Text Meshes http://docs.unity3d.com/Manual/class-TextMesh.html
+- example: http://dl.dropboxusercontent.com/u/19887116/webplayer_allegory/webplayer_allegory.html
