@@ -23,3 +23,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 - label each part of your diagram using Text Meshes http://docs.unity3d.com/Manual/class-TextMesh.html
 - if you forgot how to use a part of Unity, see the video tutorials here http://unity3d.com/learn/tutorials/topics/interface-essentials
 - example: http://dl.dropboxusercontent.com/u/19887116/webplayer_allegory/webplayer_allegory.html
+
+***
+ADD LINKS TO YOUR CAVE WEBPLAYER HTMLs BELOW HERE
+***
