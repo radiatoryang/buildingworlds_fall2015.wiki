@@ -54,3 +54,6 @@ Tyler Henry
 
 Joanna Chin
 <a href="http://jochin.itch.io/my-cave">Jo's Allegory of the Cave</a>
+
+Weili Shi
+<a href="file:///Users/shiwl/Google%20Drive/Coursework/Building%20Worlds/Code/Week%201/Builds/myFirstBuild/take1/take1.html">Cave Allegory</a>
