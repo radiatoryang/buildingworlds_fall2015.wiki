@@ -51,3 +51,6 @@ Ben Miller
 
 Tyler Henry
 <a href="http://tylerhenry.com/buildingworlds/cave_allegory/cave_tylerhenry.html">My Cave</a>
+
+Joanna Chin
+<a href="http://jochin.itch.io/my-cave">Jo's Allegory of the Cave</a>
