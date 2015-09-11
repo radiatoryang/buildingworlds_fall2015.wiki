@@ -67,3 +67,6 @@ Yunqi Zhou
 Eliana (Xue) Feng
 <a href= "http://elianafeg.itch.io/plato-cave?secret=FULZ1PejUE7s4l0K8qRPdtDHr4"> Plato Cave </a>
 ![](https://www.dropbox.com/s/cec8dwtc31uqbdc/Final.png?dl=0)
+
+Joy
+<a href="http://joypeng.itch.io/homework1">Week1 Cave</a>
