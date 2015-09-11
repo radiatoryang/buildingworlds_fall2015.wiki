@@ -57,3 +57,6 @@ Joanna Chin
 
 Weili Shi
 <a href="http://shiwl.itch.io/cave-allegory?secret=KmA2C5sCYNkdexB32bXGWsNmwjI">Cave Allegory</a>
+
+Bryan Collinsworth
+<a href="http://bbcollinsworth.itch.io/week1fuitch">Week 1 - Cavetastic</a>
