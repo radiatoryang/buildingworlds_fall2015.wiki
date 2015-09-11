@@ -93,3 +93,6 @@ Geyao Zhang
 
 Roz Paradis
 <a href="http://roz.itch.io/cave?secret=cSUrdhRNdN0dWnyndu5xPa9dc">Week1 Cave</a>
+
+Yu Zhang
+<a href="http://yuzhang.itch.io/thecave">Week1 Cave</a>
