@@ -60,3 +60,6 @@ Weili Shi
 
 Bryan Collinsworth
 <a href="http://bbcollinsworth.itch.io/week1fuitch">Week 1 - Cavetastic</a>
+
+Yunqi Zhou
+<a href="http://zhouy546.itch.io/week-01-homework">Week 1 - Cavetastic</a>
