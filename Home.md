@@ -30,3 +30,5 @@ ADD LINKS TO YOUR CAVE WEBPLAYER HTMLs BELOW HERE
 
 Karen Mercado 
 http://karenlorena.com/Building_Worlds/PlatosCave.html
+
+Charles Saidel (Aerial View) https://www.dropbox.com/s/4j0lg91lt1yvx5f/CS_Allegory%20of%20the%20Cave_Final.html?dl=0 (Inside View) https://www.dropbox.com/s/n5062qwxbx650io/CS_Allegory%20of%20the%20Cave_Final%20Inside.html?dl=0
