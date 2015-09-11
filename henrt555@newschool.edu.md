@@ -47,7 +47,7 @@ Lucy Bonner
 <a href="http://lucymbonner.github.io/building_worlds/caveBuild.html">Cave Build</a>
 
 Ben Miller 
-<a href="https://www.dropbox.com/s/f5cwye99ycp5qz8/CaveAllegory.html?dl=0">Allegory of the Cave</a>
+<a href="http://benmirath.github.io">Allegory of the Cave</a>
 
 Tyler Henry
 <a href="http://tylerhenry.com/buildingworlds/cave_allegory/cave_tylerhenry.html">My Cave</a>
