@@ -16,6 +16,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
+- finish BOTH SIDES of code handout
 - finish text world lab; mod an additional "gate" and 2+ rooms into your version
 - read 10PRINT ch. 10 + ch. 15 -- free PDF is here http://10print.org/
 - example: http://jzhong.itch.io/text-adventure
