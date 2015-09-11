@@ -73,3 +73,6 @@ Eliana (Xue) Feng
 
 Geyao Zhang
 <a href="http://geyao.itch.io/geyaos">Week1 Cave</a>
+
+Roz Paradis
+<a href="http://roz.itch.io/cave?secret=cSUrdhRNdN0dWnyndu5xPa9dc">Week1 Cave</a>
