@@ -15,6 +15,22 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# WEEK 2: TEXTUAL WORLD + read 10PRINT
+- finish text world lab; mod an additional "gate" and 2+ rooms into your version
+- read 10PRINT ch. 10 + ch. 15 -- free PDF is here http://10print.org/
+- example: http://jzhong.itch.io/text-adventure
+
+***
+ADD LINKS TO TEXT WORLDS BELOW HERE
+***
+
+
+      
+      
+ 
+
+          
+
 ![](http://faculty.washington.edu/smcohen/320/platoscave.gif)
 # WEEK 1: CAVE ALLEGORY
 - watch https://www.youtube.com/watch?v=UQfRdl3GTw4 // read https://en.wikipedia.org/wiki/Allegory_of_the_Cave 
