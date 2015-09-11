@@ -45,3 +45,6 @@ Ralph Moreau
 
 Lucy Bonner
 <a href="http://lucymbonner.github.io/building_worlds/caveBuild.html">Cave Build</a>
+
+Ben Miller 
+<a href="https://www.dropbox.com/s/f5cwye99ycp5qz8/CaveAllegory.html?dl=0">Allegory of the Cave</a>
