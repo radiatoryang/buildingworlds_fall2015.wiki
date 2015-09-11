@@ -32,6 +32,6 @@ Karen Mercado
 http://karenlorena.com/Building_Worlds/PlatosCave.html
 
 Charles Saidel  
-<a href="https://www.dropbox.com/s/4j0lg91lt1yvx5f/CS_Allegory%20of%20the%20Cave_Final.html?dl=0">Aerial View</a> 
-&nbsp;&nbsp;<a href="https://www.dropbox.com/s/n5062qwxbx650io/CS_Allegory%20of%20the%20Cave_Final%20Inside.html?dl=0">Inside View</a>
-&nbsp;&nbsp;<a href="https://www.dropbox.com/home/CS_Buiding%20Worlds?preview=Plato_Silanion_Musei_Capitolini_MC1377.jpg">Aerial Ref Image</a>
+<a href="https://dl.dropboxusercontent.com/u/106193218/CS_Allegory%20of%20the%20Cave_Final/CS_Allegory%20of%20the%20Cave_Final.html">Aerial View</a> 
+&nbsp;&nbsp;<a href="https://dl.dropboxusercontent.com/u/106193218/CS_Allegory%20of%20the%20Cave_Final%20Inside/CS_Allegory%20of%20the%20Cave_Final%20Inside.html">Inside View</a>
+&nbsp;&nbsp;<a href="https://dl.dropboxusercontent.com/u/106193218/Plato_Silanion_Musei_Capitolini_MC1377.jpg">Aerial Ref Image</a>
