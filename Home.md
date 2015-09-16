@@ -23,9 +23,8 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 
 ***
 ADD LINKS TO TEXT WORLDS BELOW HERE
-</br>
-Eliana Feng: <a href="http://elianafeg.itch.io/class-registration-">Text Adventure</a>
 ***
+Eliana Feng: <a href="http://elianafeg.itch.io/class-registration-">Text Adventure</a>
 
 
       
