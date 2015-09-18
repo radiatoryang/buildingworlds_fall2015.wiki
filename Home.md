@@ -15,6 +15,25 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# WEEK 3 homework
+
+### watch "Ways of Seeing" episode 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
+
+### model an interactive still-life of a technological object
+- spend at least 60 minutes in Maya to model an object or series of objects
+- add a "museum plaque" next to it (use Text Mesh or Unity UI Text) to tell us more about the object... what is it, and why did you choose that object(s) to represent "technology"?
+- import it into Unity, make it INTERACTIVE -- let us rotate the object (or, a bit more difficult: rotate the camera around the object)
+- fun idea: tweak the Unity material to make it look like it's made of gray marble, like a statue? or more like bronze?
+
+***
+LINK TO INTERACTIVE STILL-LIFES BELOW HERE
+***
+
+
+        
+        
+            
+
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
 - finish BOTH SIDES of code handout
 - finish text world lab; mod an additional "gate" and 2+ rooms into your version
