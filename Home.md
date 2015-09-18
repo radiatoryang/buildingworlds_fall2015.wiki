@@ -29,7 +29,8 @@ Geyao Zhang: <a href="http://geyao.itch.io/word-ad">D12 Adventure</a>
 
 Lucy Bonner: <a href="http://b.parsons.edu/~bonnl287/castle_1/castle_1.html">Strange Castle</a>
 
-Karen Mercado: http://www.karenlorena.com/Building_Worlds/Text_World/Text_World.html
+Karen Mercado: <a href="http://www.karenlorena.com/Building_Worlds/Text_World/Text_World.html">Text World</a>
+ 
 
       
       
