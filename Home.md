@@ -25,6 +25,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ADD LINKS TO TEXT WORLDS BELOW HERE
 ***
 Eliana Feng: <a href="http://elianafeg.itch.io/class-registration-">Text Adventure</a>
+
 Geyao Zhang: <a href="http://geyao.itch.io/word-ad">D12 Adventure</a>
 
 Lucy Bonner: <a href="http://b.parsons.edu/~bonnl287/castle_1/castle_1.html">Strange Castle</a>
@@ -32,6 +33,8 @@ Lucy Bonner: <a href="http://b.parsons.edu/~bonnl287/castle_1/castle_1.html">Str
 Karen Mercado: <a href="http://www.karenlorena.com/Building_Worlds/Text_World/Text_World.html">Text World</a>
  
 Ralph Moreau <a href="http://reidodesign.co/up/BW/assignment2/final.html">Dragon Pelt</a>
+
+Weili Shi <a href="http://shiwl.itch.io/the-legend-of-sword-and-fairy?secret=Mjh19QwkTaBX4j5a1w8jW0M3PfI">The Legend of Sword and Fairy</a>
       
       
  
