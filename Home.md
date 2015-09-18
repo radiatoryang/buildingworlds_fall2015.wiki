@@ -41,9 +41,9 @@ Weili Shi <a href="http://shiwl.itch.io/the-legend-of-sword-and-fairy?secret=Mjh
 
 Sarah Page <a href="http://sarahepage.com/text/text.html">Text Adventure!</a>
 
-Ben Miller 
+Ben Miller <br/>
 <a href="http://benmirath.itch.io/building-worlds-textural-world"> Text Adventure?</a>      
-<a = "http://benmirath.itch.io/building-worlds-textural-world-2">Text Experiment</a>
+<a href="http://benmirath.itch.io/building-worlds-textural-world-2">Text Experiment</a>
       
 Tyler Henry <a href="http://tylerhenry.com/buildingworlds/hack_the_planet/hack_the_planet.html">HACK THE PLANET</a>
  
