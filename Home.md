@@ -24,6 +24,9 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 ADD LINKS TO TEXT WORLDS BELOW HERE
 ***
+
+Bryan Collinsworth: <a href="http://bbcollinsworth.itch.io/genesis19">G E N E S I S  1 9</a>
+
 Eliana Feng: <a href="http://elianafeg.itch.io/class-registration-">Text Adventure</a>
 
 Geyao Zhang: <a href="http://geyao.itch.io/word-ad">D12 Adventure</a>
