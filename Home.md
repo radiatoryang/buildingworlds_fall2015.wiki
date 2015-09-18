@@ -45,7 +45,7 @@ Ben Miller <a href="http://benmirath.itch.io/building-worlds-textural-world"> Te
       
 Tyler Henry <a href="http://tylerhenry.com/buildingworlds/hack_the_planet/hack_the_planet.html">HACK THE PLANET</a>
  
-Roz Paradis <a href="http://roz.itch.io/dinner-guest>Dinner Guest in a Textural World</a>
+Roz Paradis <a href="http://roz.itch.io/dinner-guest">Dinner Guest in a Textural World</a>
 
 Joanna Chin <a href="http://jochin.itch.io/bang-bang">Bang Bang</a>
 
