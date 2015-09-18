@@ -51,6 +51,8 @@ Joanna Chin <a href="http://jochin.itch.io/bang-bang">Bang Bang</a>
 
 Joy <a href="http://joypeng.itch.io/textworld">Find my cat.</a>
 
+Yihan Zhou <a href="http://lilh.itch.io/text-adventure-yihan">Text Adventure</a>
+
 
           
 
