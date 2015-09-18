@@ -47,11 +47,11 @@ Ben Miller <br/>
       
 Tyler Henry <a href="http://tylerhenry.com/buildingworlds/hack_the_planet/hack_the_planet.html">HACK THE PLANET</a>
  
-Roz Paradis <a href="http://roz.itch.io/dinner-guest">A Dinner Guest</a>
+Roz Paradis <a href="http://roz.itch.io/dinner-guest">Dinner Guest in a Textural World</a>
 
 Joanna Chin <a href="http://jochin.itch.io/bang-bang">Bang Bang</a>
 
-Joy <a href="http://joypeng.itch.io/textworld">Find my cat.</a>
+Joy <a href="http://joypeng.itch.io/textworld">Text adventure.</a>
 
 Yihan Zhou <a href="http://lilh.itch.io/text-adventure-yihan">Text Adventure</a>
 
