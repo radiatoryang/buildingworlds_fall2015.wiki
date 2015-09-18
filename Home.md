@@ -27,6 +27,8 @@ ADD LINKS TO TEXT WORLDS BELOW HERE
 Eliana Feng: <a href="http://elianafeg.itch.io/class-registration-">Text Adventure</a>
 Geyao Zhang: <a href="http://geyao.itch.io/word-ad">D12 Adventure</a>
 
+Lucy Bonner: <a href="http://b.parsons.edu/~bonnl287/castle_1/castle_1.html">Strange Castle</a>
+
 
       
       
