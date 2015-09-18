@@ -50,7 +50,6 @@ Roz Paradis <a href="http://roz.itch.io/dinner-guest>Dinner Guest in a Textural 
 
 Joy <a href="http://joypeng.itch.io/textworld">Find my cat.</a>
 
-Yihan Zhou <a href="http://lilh.itch.io/text-adventure-yihan">Text Adventure</a>
 
           
 
