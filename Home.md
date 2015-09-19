@@ -17,6 +17,14 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 
 # WEEK 3 homework
 
+### MAYA NOTES:
+- remember to hold right-click while your cursor is over a 3D polygon object
+- if your model imports weirdly into Unity, try: (1) Edit > Delete All By Type > Non-Deformer History, (2) Select an object, then Modify > Freeze Transforms
+- always activate Shading > Backface Culling (from the menu bar of Maya's scene tab) to make sure you don't model your mesh from the inside out
+- always use polygons, Unity doesn't understand anything else
+- we haven't learned how to color different parts of your model differently yet, just concentrate on the shape for now
+- it's ok to make your model out of multiple objects, and it's ok for objects to intersect into each other
+
 ### watch "Ways of Seeing" episode 1 https://www.youtube.com/watch?v=0pDE4VX_9Kk
 
 ### model an interactive still-life of a technological object
