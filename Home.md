@@ -57,7 +57,8 @@ Weili Shi: [LOGO Build Brick](http://shiwl.itch.io/lego-piece?secret=KZmaerM4Pl6
 Joy: <a href= "http://joypeng.itch.io/object"> cane and eyepatch </a>
 
 Yihan Zhou: <a href= "http://lilh.itch.io/macintosh-classic-ii"> Macintosh Classic II </a>
-            
+  
+Ralph Moreau <a href="http://reidodesign.co/up/BW/expression/unity_web.html">langue</a>     
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
 - finish BOTH SIDES of code handout
