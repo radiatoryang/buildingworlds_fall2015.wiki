@@ -66,6 +66,8 @@ Roz <a href="http://roz.itch.io/pencil-">Pencil</a>
 
 Yunqi<a href="http://zhouy546.itch.io/home-work3">Light_Rolling</a>  
 
+Tyler<a href="http://tylerhenry.com/buildingworlds/magic_lantern/magic_lantern.html">The Magic Lantern</a>
+
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
 - finish BOTH SIDES of code handout
