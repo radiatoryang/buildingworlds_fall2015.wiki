@@ -62,6 +62,9 @@ Yihan Zhou: <a href= "http://lilh.itch.io/macintosh-classic-ii"> Macintosh Class
   
 Ralph Moreau <a href="http://reidodesign.co/up/BW/expression/unity_web.html">langue</a>     
 
+Roz <a href="http://roz.itch.io/pencil-">Pencil</a>   
+
+
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
 - finish BOTH SIDES of code handout
 - finish text world lab; mod an additional "gate" and 2+ rooms into your version
