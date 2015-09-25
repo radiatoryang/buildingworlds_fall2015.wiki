@@ -53,6 +53,8 @@ Lucy Bonner: <a href="http://b.parsons.edu/~bonnl287/roboCanary/roboCanary.html"
 Karen Mercado: <a href= "http://karenlorena.com/Building_Worlds/Turntable/Turntable.html">Turntable</a>
 
 Weili Shi: [LOGO Build Brick](http://shiwl.itch.io/lego-piece?secret=KZmaerM4Pl6YU6chcErQbm1PweM)
+
+Joy: <a href= "http://joypeng.itch.io/object"> </a>
             
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
