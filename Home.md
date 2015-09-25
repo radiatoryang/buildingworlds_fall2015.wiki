@@ -46,7 +46,9 @@ Eliana Feng: <a href= "http://elianafeg.itch.io/museum-object"> Santorini Archit
 
 Sarah Page: <a href="http://www.sarahepage.com/gameboy_scene_1/gameboy_scene_1.html">Gameboy, Scene 1</a> + <a href="http://www.sarahepage.com/gameboy_scene_2/gameboy_scene_2.html">Gameboy, Scene 2</a>
 
-Ben Miller: <a href="http://benmirath.itch.io/building-worlds-interactive-still-life">Headphones</a>
+Ben Miller: 
+<a href="http://benmirath.itch.io/building-worlds-interactive-still-life">Headphones</a>
+<a href="http://benmirath.itch.io/building-worlds-interactive-still-life-lite">Headphones - Media Lite</a>
 
 Lucy Bonner: <a href="http://b.parsons.edu/~bonnl287/roboCanary/roboCanary.html">Speculative Surveillance RoboCanary</a>
 
