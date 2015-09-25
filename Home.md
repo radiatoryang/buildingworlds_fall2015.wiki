@@ -49,6 +49,8 @@ Sarah Page: <a href="http://www.sarahepage.com/gameboy_scene_1/gameboy_scene_1.h
 Ben Miller: <a href="http://benmirath.itch.io/building-worlds-interactive-still-life">Headphones</a>
 
 Lucy Bonner: <a href="http://b.parsons.edu/~bonnl287/roboCanary/roboCanary.html">Speculative Surveillance RoboCanary</a>
+
+Weili Shi: [LOGO Build Brick](http://shiwl.itch.io/lego-piece?secret=KZmaerM4Pl6YU6chcErQbm1PweM)
             
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
