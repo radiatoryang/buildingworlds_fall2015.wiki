@@ -45,6 +45,8 @@ Bryan Collinsworth: <a href="http://bbcollinsworth.itch.io/technology?secret=IHq
 Eliana Feng: <a href= "http://elianafeg.itch.io/museum-object"> Santorini Architecture </a>
 
 Sarah Page: <a href="http://www.sarahepage.com/gameboy_scene_1/gameboy_scene_1.html">Gameboy, Scene 1</a> + <a href="http://www.sarahepage.com/gameboy_scene_2/gameboy_scene_2.html">Gameboy, Scene 2</a>
+
+Ben Miller: <a href="http://benmirath.itch.io/building-worlds-interactive-still-life">Headphones</a>
             
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
