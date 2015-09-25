@@ -39,7 +39,9 @@ LINK TO INTERACTIVE STILL-LIFES BELOW HERE
 ***
 
 Joanna Chin: <a href="http://jochin.itch.io/femtech">FemTech</a>
+
 Bryan Collinsworth: <a href="http://bbcollinsworth.itch.io/technology?secret=IHq30wbe5wz4oT2J6C6qgZI7Me8">TECHNOLOGY. IN. SPACE.</a>
+
 Eliana Feng: <a href= "http://elianafeg.itch.io/museum-object"> Santorini Architecture </a>
 
 
