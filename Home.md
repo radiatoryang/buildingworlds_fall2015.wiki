@@ -160,7 +160,7 @@ Yunqi Zhou
 <a href="http://zhouy546.itch.io/week-01-homework">Week 1 - Cavetastic</a>
 
 Joy
-<a href="http://joypeng.itch.io/homework1">Week1 Cave</a>
+<a href="http://joypeng.itch.io/homework1?secret=0bOFWE7og7DNe9KPoHU19qO2IU">Week1 Cave</a>
 
 Eliana (Xue) Feng
 <a href= "http://elianafeg.itch.io/plato-cave?secret=FULZ1PejUE7s4l0K8qRPdtDHr4"> Plato Cave Without Spotlight </a>
