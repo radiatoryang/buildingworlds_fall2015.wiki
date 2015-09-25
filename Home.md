@@ -15,6 +15,27 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# week 4: create an interactive Turing Test dance-off
+### DO THE TWO HANDOUTS: Vector math handout, both side of the code handout
+
+### DEVELOP A TURING TEST DANCE-OFF
+- learn what the original Turing Test is, read "Coffeehouse Conversations pt. 1" by Doug Hofstadter PDF: https://dl.dropboxusercontent.com/u/19887116/_labs/coffeehouse_convo.pdf
+- the idea: a human user dances alongside the cpu dancer, and next week we will try to decide which dancer is human and which is not!
+- model a single "dancer" model in Maya, be as abstract or creative as you want
+- model a simple "stage" in Maya, be as abstract or creative as you want
+- add school appropriate dance music
+- place two dancer objects on the stage, pose your camera and a spotlight
+- for the human-controlled dancer, translate this pseudocode into C# code https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-4---human-dancer-pseudocode
+- for the cpu-controlled AI dancer, translate this pseudocode into C# code https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-4-AI-dancer-pseudocode
+- MAKE IT WORK!!!
+
+***
+add webplayer links below
+***
+
+         
+        
+
 # WEEK 3 homework
 
 ### MAYA NOTES:
