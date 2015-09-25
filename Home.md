@@ -55,6 +55,8 @@ Karen Mercado: <a href= "http://karenlorena.com/Building_Worlds/Turntable/Turnta
 Weili Shi: [LOGO Build Brick](http://shiwl.itch.io/lego-piece?secret=KZmaerM4Pl6YU6chcErQbm1PweM)
 
 Joy: <a href= "http://joypeng.itch.io/object"> cane and eyepatch </a>
+
+Joy: <a href= "http://lilh.itch.io/macintosh-classic-ii"> Macintosh Classic II </a>
             
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
