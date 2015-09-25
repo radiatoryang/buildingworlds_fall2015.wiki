@@ -56,7 +56,7 @@ Weili Shi: [LOGO Build Brick](http://shiwl.itch.io/lego-piece?secret=KZmaerM4Pl6
 
 Joy: <a href= "http://joypeng.itch.io/object"> cane and eyepatch </a>
 
-Joy: <a href= "http://lilh.itch.io/macintosh-classic-ii"> Macintosh Classic II </a>
+Yihan Zhou: <a href= "http://lilh.itch.io/macintosh-classic-ii"> Macintosh Classic II </a>
             
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
