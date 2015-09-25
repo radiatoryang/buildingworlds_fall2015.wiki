@@ -50,6 +50,8 @@ Ben Miller: <a href="http://benmirath.itch.io/building-worlds-interactive-still-
 
 Lucy Bonner: <a href="http://b.parsons.edu/~bonnl287/roboCanary/roboCanary.html">Speculative Surveillance RoboCanary</a>
 
+Karen Mercado: <a href= "http://karenlorena.com/Building_Worlds/Turntable/Turntable.html"></a>
+
 Weili Shi: [LOGO Build Brick](http://shiwl.itch.io/lego-piece?secret=KZmaerM4Pl6YU6chcErQbm1PweM)
             
 
