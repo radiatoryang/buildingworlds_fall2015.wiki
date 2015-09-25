@@ -101,7 +101,7 @@ Roz Paradis <a href="http://roz.itch.io/dinner-guest">Dinner Guest in a Textural
 
 Joanna Chin <a href="http://jochin.itch.io/bang-bang">BANG BANG</a>
 
-Joy <a href="http://joypeng.itch.io/textworld">Text adventure.</a>
+Joy <a href="http://joypeng.itch.io/textworld?secret=9Je2g2wWha3utMQ2zHj3hlZ7A">Text adventure.</a>
 
 Yihan Zhou <a href="http://lilh.itch.io/text-adventure-yihan">Text Adventure</a>
 
