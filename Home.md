@@ -62,7 +62,9 @@ Yihan Zhou: <a href= "http://lilh.itch.io/macintosh-classic-ii"> Macintosh Class
   
 Ralph Moreau <a href="http://reidodesign.co/up/BW/expression/unity_web.html">langue</a>     
 
-Roz <a href="http://roz.itch.io/pencil-">Pencil</a>   
+Roz <a href="http://roz.itch.io/pencil-">Pencil</a> 
+
+Yunqi<a href="http://zhouy546.itch.io/home-work3 ">Light_Rolling</a>  
 
 
 # WEEK 2: TEXTUAL WORLD + read 10PRINT
