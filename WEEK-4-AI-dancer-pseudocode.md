@@ -8,12 +8,12 @@
 
 // GENERATE HORIZONTAL MOVEMENT
 // declare a float "targetX", initialize to targetPosition's X
-// add [a random number from -1f to 1f] to existing targetX
+// add [a random number from -1f to 1f] to existing targetX (HINT: google "Random.Range()")
 // clamp targetX between -5f and 5f using Mathf.Clamp() (google how to use it)
 
 // GENERATE VERTICAL MOVEMENT
 // declare a float "targetZ", initialize to targetPosition's Z
-// add [a random number from -1f to 1f] to existing targetZ
+// add [a random number from -1f to 1f] to existing targetZ (HINT: google "Random.Range()")
 // clamp targetZ between -5f and 5f using Mathf.Clamp() (google how to use it)
 
 // ACTUALLY MOVE THE OBJECT NOW
