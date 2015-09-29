@@ -199,3 +199,6 @@ Roz Paradis
 
 Yu Zhang
 <a href="http://yuzhang.itch.io/thecave">Week1 Cave</a>
+
+Yihan Zhou
+<a href="http://lilh.itch.io/cave-allegory">Week1 Cave</a>
