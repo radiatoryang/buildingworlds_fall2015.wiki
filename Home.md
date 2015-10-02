@@ -33,7 +33,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 add webplayer links below
 ***
 
-Lucy: <a href=b.parsons.edu/~bonnl287/cat_dance_fever/cat_dance_fever.html>Cat Dance Fever</a>
+Lucy: <a href="b.parsons.edu/~bonnl287/cat_dance_fever/cat_dance_fever.html">Cat Dance Fever</a>
 
 Geyao: <a href=http://geyao.itch.io/turing-test-dance-off>Participation setting - up exercises to radio music is good for health.</a>
          
