@@ -41,7 +41,7 @@ Charles: <a href =https://dl.dropboxusercontent.com/u/106193218/CS_hexapodTuring
 
 Ben: <a href="http://benmirath.itch.io/dance-floor-1-player">Dance like Nobody's Watching</a>
 
-Yunqi Zhou :<a href="http://zhouy546.itch.io/dance-cube>dance_cube</a>
+Yunqi Zhou :<a href="http://zhouy546.itch.io/dance-cube">dance_cube</a>
 
 # WEEK 3 homework
 
