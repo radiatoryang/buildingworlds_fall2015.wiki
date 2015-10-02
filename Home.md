@@ -15,6 +15,26 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# week 5: rube goldberg machine (search on YouTube for inspiration)
+### rube goldberg machine
+- 7+ phases (E.G. 20 dominos is 1 phase)
+- add school appropriate background music (OK GO is banned)
+- no default Unity colors or skybox
+- include at least 2 solid objects you made in Maya
+- camera: static zoomed out is OK... for dynamic moving cameras: parent to a physics object, or move using code
+
+### read Coffeehouse Conversations pt. 2
+- https://dl.dropboxusercontent.com/u/19887116/_labs/coffeehouse_convo2.pdf
+- it has 2 parts: the end of the conversation, and a story about talking to a military-grade Turing Test AI chatbot
+
+***
+add links to goldberg webplayers below here
+***
+           
+          
+           
+***
+
 # week 4: create an interactive Turing Test dance-off
 ### DO THE TWO HANDOUTS: Vector math handout, both side of the code handout
 
