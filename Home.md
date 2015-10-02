@@ -36,7 +36,7 @@ add webplayer links below
 Lucy: <a href=b.parsons.edu/~bonnl287/cat_dance_fever/cat_dance_fever.html>Cat Dance Fever</a>
 Geyao: <a href=http://geyao.itch.io/turing-test-dance-off>Participation setting - up exercises to radio music is good for health.</a>
          
-        
+Charles: <https://www.dropbox.com/sh/h0tpxq6539unscp/AAAN2RaEj0ftBUXx4Zl6Agnqa?dl=0>Hexapod Dance off (On the belly of a hexapod? whatttttt?)</a>        
 
 # WEEK 3 homework
 
