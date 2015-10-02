@@ -49,6 +49,8 @@ Tyler: <a href="http://tylerhenry.com/buildingworlds/picasso_baby/picasso_baby.h
 
 Karen: <a href="http://karenlorena.com/Building_Worlds/TurinTest/turintest.html">Boogie</a>
 
+Jo: <a href="http://jochin.itch.io/jigglypuff-dance-off">Jigglypuff Dance Off</a>
+
 # WEEK 3 homework
 
 ### MAYA NOTES:
