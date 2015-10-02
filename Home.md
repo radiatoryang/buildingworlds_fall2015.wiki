@@ -47,6 +47,8 @@ Yunqi Zhou :<a href="http://zhouy546.itch.io/dance-cube">dance_cube</a>
 
 Tyler: <a href="http://tylerhenry.com/buildingworlds/picasso_baby/picasso_baby.html">Picasso Baby</a>
 
+Karen: <a href="http://karenlorena.com/Building_Worlds/TurinTest/turintest.html">Boogie</a>
+
 # WEEK 3 homework
 
 ### MAYA NOTES:
