@@ -43,6 +43,8 @@ Ben: <a href="http://benmirath.itch.io/dance-floor-1-player">Dance like Nobody's
 
 Yunqi Zhou :<a href="http://zhouy546.itch.io/dance-cube">dance_cube</a>
 
+Tyler: <a href="http://tylerhenry.com/buildingworlds/picasso_baby/picasso_baby.html">Picasso Baby</a>
+
 # WEEK 3 homework
 
 ### MAYA NOTES:
