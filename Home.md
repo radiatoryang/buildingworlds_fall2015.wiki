@@ -41,6 +41,8 @@ Eliana: <a href = "http://elianafeg.itch.io/dancer"> EDM RAVE </a>
          
 Charles: <a href =https://dl.dropboxusercontent.com/u/106193218/CS_hexapodTuringTest/hexapodTuringTest.html>Hexapod Dance off (On the belly of a hexapod? whatttttt?)</a>  
 
+Bryan: <a href="http://www.bbcollinsworth.com/games/Week4.html">RobotBot</a>
+
 Ben: <a href="http://benmirath.itch.io/dance-floor-1-player">Dance like Nobody's Watching</a>
 
 Yunqi Zhou :<a href="http://zhouy546.itch.io/dance-cube">dance_cube</a>
