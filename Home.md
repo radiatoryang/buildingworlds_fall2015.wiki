@@ -16,6 +16,8 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
 # week 5: rube goldberg machine (search on YouTube for inspiration)
+UNITY PHYSICS VIDEO TUTORIAL REVIEW: http://unity3d.com/learn/tutorials/topics/physics // watch "3D Physics": 1, 3, 6, 7
+
 ### rube goldberg machine
 - 7+ phases (E.G. 20 dominos is 1 phase)
 - add school appropriate background music (OK GO is banned)
