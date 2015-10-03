@@ -77,6 +77,8 @@ Joy: <a href="http://joypeng.itch.io/dancingrobot?secret=8P12HAUOIpL8OuwH9EmhuXp
 
 Sarah: <a href="http://www.sarahepage.com/berets/berets.html">Dancing Frenchmen</a>
 
+Yihan: <a href="http://lilh.itch.io/dance-as-you-wish">Dream Dancer </a>
+
 # WEEK 3 homework
 
 ### MAYA NOTES:
