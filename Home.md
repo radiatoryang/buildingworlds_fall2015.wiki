@@ -75,6 +75,8 @@ Jo: <a href="http://jochin.itch.io/jigglypuff-dance-off">Jigglypuff Dance Off</a
 
 Joy: <a href="http://joypeng.itch.io/dancingrobot?secret=8P12HAUOIpL8OuwH9EmhuXpbVY0">Dancing eggs</a>
 
+Sarah: <a href="http://www.sarahepage.com/berets/berets.html">Dancing Frenchmen</a>
+
 # WEEK 3 homework
 
 ### MAYA NOTES:
