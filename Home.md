@@ -79,6 +79,8 @@ Sarah: <a href="http://www.sarahepage.com/berets/berets.html">Dancing Frenchmen<
 
 Yihan: <a href="http://lilh.itch.io/dance-as-you-wish">Dream Dancer </a>
 
+Roz: <a href = "http://roz.itch.io/plantparty">Plant Party</a>
+
 # WEEK 3 homework
 
 ### MAYA NOTES:
