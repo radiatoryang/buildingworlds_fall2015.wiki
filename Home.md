@@ -40,6 +40,8 @@ Joanna: <a href="http://jochin.itch.io/something-good-machine">Something Good Ma
 Charles: <a href="https://dl.dropboxusercontent.com/u/106193218/Rube%20Goldberg/Rube%20Goldber%20Machine.html">H to the E to the Double Hockey Sticks</a> <a href="https://dl.dropboxusercontent.com/u/106193218/BW_Explosion/Explosion.html">Explosion Effect</a>
 
 Ben: <a href="http://benmirath.itch.io/rube-goldberg-machine">Enthusiasm Curbed</a>
+
+Geyao: <a href="http://geyao.itch.io/w05rube-goldberg-machine-">Bilibili</a>
      
           
            
