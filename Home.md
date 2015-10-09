@@ -15,6 +15,31 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world 
+
+"Windosill" 
+"Pale Machine"
+"Monument Valley"
+
+- this can be a very small game of some kind
+- this can be a series of musical toys (e.g. Pale Machine) http://bo-en.info/URLpalemachine.html
+- this can be one complex toy tableau (e.g. Windosill) http://windosill.com/
+- this can be an editable visualization (e.g. Panoramical) http://panoramic.al/
+
+- ... whatever it is, it should reflect some aspect of YOU
+- banned: Unity terrain tool, Unity environment assets... I never want to see Unity water again
+
+HOMEWORK:
+- prototype your midterm project
+- prototype the interaction first
+- this is due in 3 weeks
+
+***
+ADD PROTOTYPE WEB PLAYERS BELOW
+***
+        
+         
+
 # week 5: rube goldberg machine (search on YouTube for inspiration)
 UNITY PHYSICS VIDEO TUTORIAL REVIEW: http://unity3d.com/learn/tutorials/topics/physics // watch "3D Physics": 1, 3, 6, 7
 
