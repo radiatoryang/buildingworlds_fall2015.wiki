@@ -44,6 +44,8 @@ Ben: <a href="http://benmirath.itch.io/rube-goldberg-machine">Enthusiasm Curbed<
 Geyao: <a href="http://geyao.itch.io/w05rube-goldberg-machine-">Bilibili</a>
 
 Karen: <a href="http://karenlorena.com/Building_Worlds/machine/machine.html">Something Something Machine</a>
+
+Lucy: <a href="http://b.parsons.edu/~bonnl287/molasses/molasses.html">Molasses</a>
      
           
            
