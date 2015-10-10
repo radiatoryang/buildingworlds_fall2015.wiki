@@ -15,7 +15,7 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
-# WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world 
+# WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world (INDIVIDUAL, no groups)
 - this can be a very small game of some kind
 - this can be a series of musical toys (e.g. Pale Machine) http://bo-en.info/URLpalemachine.html
 - this can be one complex toy tableau (e.g. Windosill) http://windosill.com/
@@ -23,7 +23,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 
 ... whatever it is, it should reflect some aspect of YOU (your interests, your heritage, your political beliefs, your relationships, your daily life, etc.)
 - banned: Unity terrain tool, Unity environment assets... I never want to see Unity water again
-- most of the requirements are intentionally open-ended: feel free to use this project in another class as well, as long as you are also meeting my requirements as well
+- most of the requirements are intentionally open-ended: feel free to use this project in another class as well, as long as the other teacher knows and you are also meeting my requirements as well
 
 HOMEWORK:
 - prototype your midterm project; prototype the interaction first (what will the space look like? keyboard or mouse control? try to code something)
