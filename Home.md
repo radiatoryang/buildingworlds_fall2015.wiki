@@ -21,7 +21,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 - this can be one complex toy tableau (e.g. Windosill) http://windosill.com/
 - this can be an editable visualization (e.g. Panoramical) http://panoramic.al/
 
-- ... whatever it is, it should reflect some aspect of YOU (your interests, your heritage, your political beliefs, your relationships, your daily life, etc.)
+... whatever it is, it should reflect some aspect of YOU (your interests, your heritage, your political beliefs, your relationships, your daily life, etc.)
 - banned: Unity terrain tool, Unity environment assets... I never want to see Unity water again
 - most of the requirements are intentionally open-ended: feel free to use this project in another class as well, as long as you are also meeting my requirements as well
 
