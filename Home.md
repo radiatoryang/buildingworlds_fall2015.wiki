@@ -19,6 +19,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 - scope as small as possible, then slowly add more!
 - if you have questions, ask in the class Slack (other students may have similar questions, or they can help you)
 - it's ok to have a small project, as long as it clearly fulfills some type of experience design goal
+
 ***
 post your midterm WEBPLAYER below!
 ***
