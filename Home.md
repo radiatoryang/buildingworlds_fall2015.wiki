@@ -15,6 +15,17 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# WEEK 7/8: finish your midterm project
+- scope as small as possible, then slowly add more!
+- if you have questions, ask in the class Slack (other students may have similar questions, or they can help you)
+- it's ok to have a small project, as long as it clearly fulfills some type of experience design goal
+***
+post your midterm WEBPLAYER below!
+***
+    
+    
+     
+
 # WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world (INDIVIDUAL, no groups)
 - this can be a very small game of some kind
 - this can be a series of musical toys (e.g. Pale Machine) http://bo-en.info/URLpalemachine.html
