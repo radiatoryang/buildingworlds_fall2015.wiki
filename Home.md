@@ -82,6 +82,8 @@ UNITY PHYSICS VIDEO TUTORIAL REVIEW: http://unity3d.com/learn/tutorials/topics/p
 add links to goldberg webplayers below here
 ***
 
+Eliana: <a href="http://elianafeg.itch.io/candyland">Candy Land </a>
+
 Bryan: <a href="http://www.bbcollinsworth.com/games/VikingFuneralOMatic.html">VIKING FUNERAL-O-MATIC: A Requiem for a.parsons</a>
 
 Joanna: <a href="http://jochin.itch.io/something-good-machine">Something Good Machine</a>    
