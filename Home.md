@@ -31,7 +31,8 @@ Joanna: <a href="http://jochin.itch.io/sense-of-privilege">Sense of Privilege</a
 Geyao: <a href="http://geyao.itch.io/saveeddard">Save Eddard !</a>
 
 Weili: [Willow and Flowers](http://shiwl.itch.io/willow-and-flowers)
-     
+
+Ben: <a href="http://benmirath.itch.io/building-worlds-midterm2">Colorful Abyss</a>     
 
 # WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world (INDIVIDUAL, no groups)
 - this can be a very small game of some kind
