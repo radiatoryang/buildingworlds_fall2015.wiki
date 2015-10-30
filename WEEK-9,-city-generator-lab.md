@@ -37,8 +37,10 @@ declare a public var, of type Transform, called streetMakerPrefab (+ assign Pref
 declare a public var, of type Transform, called buildingPrefab (+ assign Prefab in inspector)
 
 UPDATE:
+// MOVEMENT: always move forward, relative to the direction I am facing
 set [current position] equal to: [current position] + [current forward direction] * 5f
 
+// BUILDING GENERATION: usually instantiate buildings, but sometimes instantiate StreetMakers perpendicular
 declare a float called "randomNumber", set it equal to a random float between 0f and 1f
 
 if "randomNumber" is less than 0.9f, then:
@@ -54,6 +56,7 @@ else:
 	else:
 		... then instantiate a clone of streetMakerPrefab at [currentPosition] with an euler rotation (0, current Y euler angle + 90 degrees, 0)
 
+// SELF-DESTRUCTION: self-destruct this StreetMaker if it has made enough buildings OR there is a building in front of it
 add 1 to "stepCount"
 declare a var of type Ray called "forwardRay", set it equal to "new Ray( [current position], [current forward direction] )"
 if ["stepCount" is greater than or equal to 15] OR [raycast with forwardRay for 5 units returns TRUE]
