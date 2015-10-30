@@ -36,6 +36,8 @@ Ben: <a href="http://benmirath.itch.io/building-worlds-midterm2">Colorful Abyss<
 
 Karen <a href= "http://karenlorena.com/Building_Worlds/Midterm/SurrealWorld.html"> Surreal World </a>  
 
+Sarah: <a href="http://sarahepage.com/dream_world/dream_world.html"> Dream World Loop! </a>
+
 # WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world (INDIVIDUAL, no groups)
 - this can be a very small game of some kind
 - this can be a series of musical toys (e.g. Pale Machine) http://bo-en.info/URLpalemachine.html
