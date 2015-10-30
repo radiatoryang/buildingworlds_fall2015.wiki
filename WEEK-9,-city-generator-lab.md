@@ -5,7 +5,7 @@ You will build a "city generator".
 * A "City" will be made of "Streets"
 * Each "Street" is made of 2 rows of buildings flanking it on left and right sides, made by a StreetMaker
 * A StreetMaker will have a random __% chance of making buildings, or a random __% chance of making more StreetMakers
-* Every StreetMaker will self-destruct after X steps, or if it touches a building
+* Every StreetMaker will self-destruct after X steps, or if there is a building in its way
 
 # SAVE OFTEN! there is technically a chance of this code causing an infinite loop / freezing Unity (why?)
 
