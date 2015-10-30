@@ -37,9 +37,9 @@ declare a public var, of type Transform, called streetMakerPrefab (+ assign in i
 declare a public var, of type Transform, called buildingPrefab (+ assign in inspector)
 
 UPDATE:
-declare a float called "randomNumber", set it equal to a random float between 0f and 1f
-
 set [current position] equal to: [current position] + [current forward direction] * 5f
+
+declare a float called "randomNumber", set it equal to a random float between 0f and 1f
 
 if "randomNumber" is less than 0.98f, then:
 	instantiate a clone of buildingPrefab at [current position + current left direction * 5f] with rotation of [current rotation]
