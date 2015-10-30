@@ -50,9 +50,9 @@ else:
 else:
 	declare a float called "anotherRandom", set it equal to a random float between 0f and 1f
 	if "anotherRandom" is less than 0.5f:
-		... then instantiate a clone of streetMakerPrefab at [currentPosition] at euler rotation (0, current Y rotation - 90 degrees, 0)
+		... then instantiate a clone of streetMakerPrefab at [currentPosition] with an euler rotation (0, current Y euler angle - 90 degrees, 0)
 	else:
-		... then instantiate a clone of streetMakerPrefab at [currentPosition] at euler rotation (0, current Y rotation + 90 degrees, 0)
+		... then instantiate a clone of streetMakerPrefab at [currentPosition] with an euler rotation (0, current Y euler angle + 90 degrees, 0)
 
 add 1 to "stepCount"
 declare a var of type Ray called "forwardRay", set it equal to "new Ray( [current position], [current forward direction] )"
