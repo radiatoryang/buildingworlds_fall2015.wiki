@@ -1,4 +1,4 @@
-### brief
+### lab summary
 
 You will build a "city generator".
 
@@ -6,12 +6,16 @@ You will build a "city generator".
 * Each "Street" is made of 2 rows of buildings, made by a StreetMaker
 * Every StreetMaker will self-destruct after X steps, or if it touches a building
 
+***
+
 # make a "skyscraper" model placeholder in Maya
 
 * in Maya, make a Cube that is 5 x 5 x 5
 * move the cube's pivot point to the CENTER OF ITS BOTTOM FACE (double-click on Move Tool button, click "Edit Pivot" in left sidebar)
 * save in a Unity assets folder, bring into Unity
 * IMPORTANT: put a Box Collider on your Maya model, save as a separate prefab
+
+***
 
 # prototype the StreetMaker
 
@@ -55,6 +59,11 @@ END UPDATE!
 ON TRIGGER ENTER:
 destroy [this gameObject] (this happens when StreetMaker runs into a building)
 </pre>
+
+* IMPORTANT: assign your prefab references! click on the Sphere, and assign "Streetmaker Prefab" to be the Sphere's prefab, and assign "Building Prefab" to be the building prefab you made before, with the Maya model
+* TEST TEST TEST! make sure it works!
+
+***
 
 # tune the prototype
 * randomize the maximum amount of steps allowed (replace the "10" near the end of the Update with a var you randomize in Start)
