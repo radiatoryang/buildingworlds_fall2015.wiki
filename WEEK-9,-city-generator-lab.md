@@ -67,12 +67,13 @@ if ["stepCount" is greater than or equal to 15] OR [raycast 5 units in front of 
 # tune the prototype
 * randomize the maximum amount of steps allowed (replace the "10" near the end of the Update with a var you randomize in Start)
 * tune the probability of creating more StreetMakers... what is too low, what is too high?
-* randomize at least one other variable or aspect of the buildings?
+* randomize at least one aspect or variable?
 * OPTIONAL: add a random chance to make 45 degree diagonal intersections instead of 90 degree intersections
 
 ***
 
 # art / usability pass
+* OPTIONAL: replace your placeholder model with something more detailed from Maya
 * change all the default Unity colors, do NOT use default skybox and default Unity gray
 * add a Text UI element to name your randomized city: for example, "New Robert City"
 * add code to let us press [R] to regenerate a new city...
