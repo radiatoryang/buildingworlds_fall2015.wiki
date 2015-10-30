@@ -42,6 +42,8 @@ Roz: <a href="http://roz.itch.io/paper-worlds-fair"> Paper World's Fair </a>
 
 Yunqi Zhou <a href="http://zhouy546.itch.io/battle-cube"> Cube Battle</a>
 
+Joy <a href="http://joypeng.itch.io/navigation?secret=PIFvzMrFt2KPgR4TUGDG5b7hUc"> Navigation</a>
+
 
 # WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world (INDIVIDUAL, no groups)
 - this can be a very small game of some kind
