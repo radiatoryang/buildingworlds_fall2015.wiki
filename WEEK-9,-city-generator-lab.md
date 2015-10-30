@@ -7,7 +7,7 @@ You will build a "city generator".
 * A StreetMaker will have a random __% chance of making buildings, or a random __% chance of making more StreetMakers
 * Every StreetMaker will self-destruct after X steps, or if it touches a building
 
-# SAVE OFTEN! there is technically a chance of Unity crashing! (why?)
+# SAVE OFTEN! there is technically a chance of this code causing an infinite loop / freezing Unity (why?)
 
 ***
 
