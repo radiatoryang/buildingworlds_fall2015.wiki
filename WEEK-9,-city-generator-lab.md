@@ -50,13 +50,14 @@ else:
 else:
 	declare a float called "anotherRandom", set it equal to a random float between 0f and 1f
 	if "anotherRandom" is less than 0.5f:
-		instantiate a clone of streetMakerPrefab at [currentPosition] with [current rotation + 90 degrees LEFT on Y axis]
+		... then instantiate a clone of streetMakerPrefab at [currentPosition] at euler rotation (0, current Y rotation - 90 degrees, 0)
 	else:
-		instantiate a clone of streetMakerPrefab at [currentPosition] with [current rotation + 90 degrees RIGHT on Y axis]
+		... then instantiate a clone of streetMakerPrefab at [currentPosition] at euler rotation (0, current Y rotation + 90 degrees, 0)
 
 add 1 to "stepCount"
-if ["stepCount" is greater than or equal to 15] OR [raycast 5 units in front of me returns TRUE]
-	destroy [this gameObject]
+declare a var of type Ray called "forwardRay", set it equal to "new Ray( [current position], [current forward direction] )"
+if ["stepCount" is greater than or equal to 15] OR [raycast with forwardRay for 5 units returns TRUE]
+	... then destroy [this gameObject]
 </pre>
 
 * IMPORTANT: assign your prefab references! click on the Sphere, and assign "Streetmaker Prefab" to be the Sphere's prefab, and assign "Building Prefab" to be the building prefab you made before, with the Maya model
