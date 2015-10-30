@@ -39,7 +39,7 @@ declare a public var, of type Transform, called buildingPrefab (+ assign in insp
 UPDATE:
 declare a float called "randomNumber", set it equal to a random float between 0f and 1f
 
-move along [current forward direction] by 5 units
+set [current position] equal to: [current position] + [current forward direction] * 5f
 
 if "randomNumber" is less than 0.98f, then:
 	instantiate a clone of buildingPrefab at [current position + current left direction * 5f] with rotation of [current rotation]
