@@ -29,7 +29,8 @@ Lucy: <a href="http://b.parsons.edu/~bonnl287/Library/Library.html">Libraries Ar
 Joanna: <a href="http://jochin.itch.io/sense-of-privilege">Sense of Privilege</a>
 
 Geyao: <a href="http://geyao.itch.io/saveeddard">Save Eddard !</a>
-    
+
+Weili: [Willow and Flowers](http://shiwl.itch.io/willow-and-flowers)
      
 
 # WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world (INDIVIDUAL, no groups)
