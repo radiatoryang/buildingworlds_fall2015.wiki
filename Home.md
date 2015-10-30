@@ -24,7 +24,8 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 post your midterm WEBPLAYER below!
 ***
 
-Lucy: <a href="http://b.parsons.edu/~bonnl287/Library/Library.html">Libraries Are Neat.</a> 
+Lucy: <a href="http://b.parsons.edu/~bonnl287/Library/Library.html">Libraries Are Neat.</a>
+Joanna: <a href="http://jochin.itch.io/sense-of-privilege">Sense of Privilege</a>
     
      
 
