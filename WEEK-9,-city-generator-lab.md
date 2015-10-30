@@ -11,7 +11,7 @@ You will build a "city generator".
 
 ***
 
-# make a "skyscraper" model placeholder in Maya
+# make a "skyscraper" building model placeholder in Maya
 
 * in Maya, make a Cube that is 5 x 5 x 5
 * move the cube's pivot point to the CENTER OF ITS BOTTOM FACE (double-click on Move Tool button, click "Edit Pivot" in left sidebar)
@@ -23,9 +23,9 @@ You will build a "city generator".
 # prototype the StreetMaker
 
 create a Sphere
-* put a Rigidbody on it, set Rigidbody to Kinematic
-* set Sphere Collider to be a trigger
-* make it into a Prefab
+* REMOVE the Sphere Collider component on the Sphere
+* rename the Sphere to "StreetMaker"
+* make it into a Prefab (drag it from Hierarchy tab into the Project tab)
 
 translate the following pseudocode into C#, and put it on the sphere:
 
@@ -33,34 +33,30 @@ translate the following pseudocode into C#, and put it on the sphere:
 Streetmaker.cs:
 
 declare a private var, of type int, called stepCount, starting at 0
-declare a public var, of type Transform, called streetMakerPrefab (+ assign in inspector)
-declare a public var, of type Transform, called buildingPrefab (+ assign in inspector)
+declare a public var, of type Transform, called streetMakerPrefab (+ assign Prefab in inspector)
+declare a public var, of type Transform, called buildingPrefab (+ assign Prefab in inspector)
 
 UPDATE:
 set [current position] equal to: [current position] + [current forward direction] * 5f
 
 declare a float called "randomNumber", set it equal to a random float between 0f and 1f
 
-if "randomNumber" is less than 0.98f, then:
-	instantiate a clone of buildingPrefab at [current position + current left direction * 5f] with rotation of [current rotation]
-	set that clone's localScale to (1f, [random number between 1 and 3], 1f)
-	instantiate a clone of buildingPrefab at [current position + current right direction * 5f] with rotation of [current rotation]
-	set that clone's localScale to (1f, [random number between 1 and 3], 1f)
+if "randomNumber" is less than 0.9f, then:
+	declare a Transform variable called "leftBuilding", and set equal to instantiated clone of buildingPrefab at [current position + current left direction * 5f] with rotation of [current rotation]
+	set "leftBuilding"s localScale to a new vector3 (1f, [random number between 1 and 5], 1f)
+else:
+	declare a Transform variable called "rightBuilding", and set equal to instantiated clone of buildingPrefab at [current position + current right direction * 5f] with rotation of [current rotation]
+	set "rightBuilding"s localScale to new vector3 (1f, [random number between 1 and 5], 1f)
 else:
 	declare a float called "anotherRandom", set it equal to a random float between 0f and 1f
 	if "anotherRandom" is less than 0.5f:
-		instantiate a clone of streetMakerPrefab at [currentPosition] with [current rotation + 90 degrees left on Y axis]
+		instantiate a clone of streetMakerPrefab at [currentPosition] with [current rotation + 90 degrees LEFT on Y axis]
 	else:
-		instantiate a clone of streetMakerPrefab at [currentPosition] with [current rotation + 90 degrees right on Y axis]
+		instantiate a clone of streetMakerPrefab at [currentPosition] with [current rotation + 90 degrees RIGHT on Y axis]
 
 add 1 to "stepCount"
-if "stepCount" is greater than or equal to 25
+if ["stepCount" is greater than or equal to 15] OR [raycast 5 units in front of me returns TRUE]
 	destroy [this gameObject]
-
-END UPDATE!
-
-ON TRIGGER ENTER:
-destroy [this gameObject] (this happens when StreetMaker runs into a building)
 </pre>
 
 * IMPORTANT: assign your prefab references! click on the Sphere, and assign "Streetmaker Prefab" to be the Sphere's prefab, and assign "Building Prefab" to be the building prefab you made before, with the Maya model
@@ -70,8 +66,11 @@ destroy [this gameObject] (this happens when StreetMaker runs into a building)
 
 # tune the prototype
 * randomize the maximum amount of steps allowed (replace the "10" near the end of the Update with a var you randomize in Start)
-* randomize at least one other variable
+* tune the probability of creating more StreetMakers... what is too low, what is too high?
+* randomize at least one other variable or aspect of the buildings?
 * OPTIONAL: add a random chance to make 45 degree diagonal intersections instead of 90 degree intersections
+
+***
 
 # art / usability pass
 * change all the default Unity colors, do NOT use default skybox and default Unity gray
@@ -79,10 +78,10 @@ destroy [this gameObject] (this happens when StreetMaker runs into a building)
 * add code to let us press [R] to regenerate a new city...
 
 <pre>
-Restart.cs
+SimpleRestart.cs
 
 UPDATE
-if player presses R on keyboard
+if user presses R on keyboard
 	then load current scene again (hint: use Application.LoadLevel() and Application.loadedLevel !!!)
 </pre>
 
