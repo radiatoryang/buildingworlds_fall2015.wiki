@@ -34,7 +34,7 @@ Weili: [Willow and Flowers](http://shiwl.itch.io/willow-and-flowers)
 
 Ben: <a href="http://benmirath.itch.io/building-worlds-midterm2">Colorful Abyss</a>   
 
-Karen <a href= "http://karenlorena.com/Building_Worlds/Midterm/SurrealWorld.html"> Surreal World </a>  
+Karen <a href= "http://karenlorena.com/Building_Worlds/Midterm/SurrealWorld2.html"> Surreal World </a>  
 
 Sarah: <a href="http://sarahepage.com/dream_world/dream_world.html"> Dream World Loop! </a>
 
