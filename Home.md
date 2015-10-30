@@ -40,6 +40,8 @@ Sarah: <a href="http://sarahepage.com/dream_world/dream_world.html"> Dream World
 
 Roz: <a href="http://roz.itch.io/paper-worlds-fair"> Paper World's Fair </a>
 
+Yunqi Zhou <a href="http://zhouy546.itch.io/battle-cube"> Yunqi Zhou</a>
+
 
 # WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world (INDIVIDUAL, no groups)
 - this can be a very small game of some kind
