@@ -4,7 +4,7 @@ You will build a "city generator".
 
 * A "City" will be made of "Streets"
 * Each "Street" is made of 2 rows of buildings, made by a StreetMaker
-* Every StreetMaker will turn off after X buildings, or if it touches a building
+* Every StreetMaker will self-destruct after X steps, or if it touches a building
 
 # make a "skyscraper" model placeholder in Maya
 
