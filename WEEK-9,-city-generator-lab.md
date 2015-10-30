@@ -3,8 +3,11 @@
 You will build a "city generator".
 
 * A "City" will be made of "Streets"
-* Each "Street" is made of 2 rows of buildings, made by a StreetMaker
+* Each "Street" is made of 2 rows of buildings flanking it on left and right sides, made by a StreetMaker
+* A StreetMaker will have a random __% chance of making buildings, or a random __% chance of making more StreetMakers
 * Every StreetMaker will self-destruct after X steps, or if it touches a building
+
+# SAVE OFTEN! there is technically a chance of Unity crashing! (why?)
 
 ***
 
@@ -38,7 +41,7 @@ declare a float called "randomNumber", set it equal to a random float between 0f
 
 move along [current forward direction] by 5 units
 
-if "randomNumber" is less than 0.95f, then:
+if "randomNumber" is less than 0.98f, then:
 	instantiate a clone of buildingPrefab at [current position + current left direction * 5f] with rotation of [current rotation]
 	set that clone's localScale to (1f, [random number between 1 and 3], 1f)
 	instantiate a clone of buildingPrefab at [current position + current right direction * 5f] with rotation of [current rotation]
@@ -51,7 +54,7 @@ else:
 		instantiate a clone of streetMakerPrefab at [currentPosition] with [current rotation + 90 degrees right on Y axis]
 
 add 1 to "stepCount"
-if "stepCount" is greater than or equal to 10
+if "stepCount" is greater than or equal to 25
 	destroy [this gameObject]
 
 END UPDATE!
