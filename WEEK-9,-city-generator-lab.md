@@ -1,3 +1,5 @@
+### EXAMPLE: https://dl.dropboxusercontent.com/u/19887116/cityGeneratorLabDemo/cityGeneratorLabDemo.html
+
 ### lab summary
 
 You will build a "city generator".
