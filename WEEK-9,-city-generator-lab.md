@@ -77,6 +77,7 @@ destroy [this gameObject] (this happens when StreetMaker runs into a building)
 * change all the default Unity colors, do NOT use default skybox and default Unity gray
 * add a Text UI element to name your randomized city: for example, "New Robert City"
 * add code to let us press [R] to regenerate a new city...
+
 <pre>
 Restart.cs
 
@@ -84,4 +85,5 @@ UPDATE
 if player presses R on keyboard
 	then load current scene again (hint: use Application.LoadLevel() and Application.loadedLevel !!!)
 </pre>
+
 * add a TextUI element that tells us we can press [R] to generate a new city
