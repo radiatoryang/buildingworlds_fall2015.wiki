@@ -14,6 +14,15 @@ for example:
 ***
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
+# WEEK 9: MAKE A CITY GENERATOR
+* lab instructions are here: https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-9,-city-generator-lab
+* if you need a lot of help, ask Victoria, she has a copy of the full C# script and can give you hints about specific lines
+
+***
+add links to city builders below
+***
+
+    
 
 # WEEK 7/8: finish your midterm project
 - scope as small as possible, then slowly add more!
