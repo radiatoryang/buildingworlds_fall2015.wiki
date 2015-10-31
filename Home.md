@@ -55,6 +55,8 @@ Joy <a href="http://joypeng.itch.io/navigation?secret=PIFvzMrFt2KPgR4TUGDG5b7hUc
 
 Yihan <a href="http://lilh.itch.io/treeguy"> treeguy</a>
 
+Tyler <a href="http://tylerhenry.com/buildingworlds/SubwayRide/SubwayRide.html">Subway Ride</a>
+
 
 # WEEK 6, start MIDTERM: create a small interactive 3D autobiographical world (INDIVIDUAL, no groups)
 - this can be a very small game of some kind
