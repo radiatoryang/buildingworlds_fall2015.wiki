@@ -22,7 +22,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 add links to city builders below
 ***
 
-    
+Eliana: <a href="http://elianafeg.itch.io/spiralcity">Spiral City</a>
 
 # WEEK 7/8: finish your midterm project
 - scope as small as possible, then slowly add more!
