@@ -14,6 +14,42 @@ for example:
 ***
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
+
+# WEEK 10: INITIAL FINAL PROJECT PITCH + PROTOTYPE
+
+### basic brief
+- final project: "make a world"
+- work in a group (2-4) or work individually, you need to decide
+- you can share this project with another class as along as the other teacher knows as well
+- ... just as long as you fulfill my requirements as well!
+
+### requirements
+- MEANINGFUL use of generation / randomization (don't just turn a random cube red or blue)
+- you need to have some 3d asset in it (keep practicing Maya)
+- you need to connect your project to one of the theoretical readings from this class... if the connection is not obvious, you will have to write a 1 paragraph artist's statement to connect it
+
+### readings from this class
+- Allegory of the Cave: the world is sensation; sensation is unreliable... truth is abstract
+- Ways of Seeing: the world is made of politics and capitalism
+- Coffeehouse Conversations (Turing Test): the world is about simulation / complexity
+- Being in the World: the world is about experience / sensation / mood / attitude
+
+### deliverable due next week:
+- a 1 paragraph (~50 words) description of your concept, and if you are working as a group, etc.
+- some sort of digital prototype in Unity
+
+***
+add concept descriptions below here
+***
+
+    
+   
+  
+
+     
+
+
+
 # WEEK 9: MAKE A CITY GENERATOR
 * lab instructions are here: https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-9,-city-generator-lab
 * if you need a lot of help, ask Victoria, she has a copy of the full C# script and can give you hints about specific lines
