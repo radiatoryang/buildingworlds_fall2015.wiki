@@ -33,6 +33,8 @@ Ben: <a href="http://benmirath.itch.io/attitudecity1">Attitude City - normal</a>
 
 Bryan: <a href="http://www.bbcollinsworth.com/games/CityMaker.html">The City of Tomorrow, YESTERDAY!</a>
 
+Tyler: <a href="http://tylerhenry.com/buildingworlds/dusk_city/dusk_city.html">Dusk City</a>
+
 
 # WEEK 7/8: finish your midterm project
 - scope as small as possible, then slowly add more!
