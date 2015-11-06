@@ -48,7 +48,6 @@ declare a float called "randomNumber", set it equal to a random float between 0f
 if "randomNumber" is less than 0.9f, then:
 	declare a Transform variable called "leftBuilding", and set equal to instantiated clone of buildingPrefab at [current position + current left direction * 5f] with rotation of [current rotation]
 	set "leftBuilding"s localScale to a new vector3 (1f, [random number between 1 and 5], 1f)
-else:
 	declare a Transform variable called "rightBuilding", and set equal to instantiated clone of buildingPrefab at [current position + current right direction * 5f] with rotation of [current rotation]
 	set "rightBuilding"s localScale to new vector3 (1f, [random number between 1 and 5], 1f)
 else:
