@@ -37,6 +37,8 @@ Tyler: <a href="http://tylerhenry.com/buildingworlds/dusk_city/dusk_city.html">D
 
 Lucy: <a href="http://b.parsons.edu/~bonnl287/someCity/someCity.html">This is a City</a>
 
+Geyao:  <a href="http://http://geyao.itch.io/citygenrator">Green City</a>
+
 
 # WEEK 7/8: finish your midterm project
 - scope as small as possible, then slowly add more!
