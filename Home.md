@@ -35,6 +35,8 @@ Bryan: <a href="http://www.bbcollinsworth.com/games/CityMaker.html">The City of 
 
 Tyler: <a href="http://tylerhenry.com/buildingworlds/dusk_city/dusk_city.html">Dusk City</a>
 
+Lucy: <a href="http://b.parsons.edu/~bonnl287/someCity/someCity.html">This is a City</a>
+
 
 # WEEK 7/8: finish your midterm project
 - scope as small as possible, then slowly add more!
