@@ -28,6 +28,8 @@ Joanna: <a href="http://jochin.itch.io/minimalist-sprawl">Minimalist Sprawl</a>
 
 Weili: [New Radiant City](http://shiwl.itch.io/neo-radiant-city)
 
+Ben <a href="http://benmirath.itch.io/attitudecity1">Attitude City: normal</a>
+
 # WEEK 7/8: finish your midterm project
 - scope as small as possible, then slowly add more!
 - if you have questions, ask in the class Slack (other students may have similar questions, or they can help you)
