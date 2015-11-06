@@ -23,7 +23,9 @@ add links to city builders below
 ***
 
 Eliana: <a href="http://elianafeg.itch.io/spiralcity">Spiral City</a>
+
 Joanna: <a href="http://jochin.itch.io/minimalist-sprawl">Minimalist Sprawl</a>
+
 Weili: [New Radiant City](http://shiwl.itch.io/neo-radiant-city)
 
 # WEEK 7/8: finish your midterm project
