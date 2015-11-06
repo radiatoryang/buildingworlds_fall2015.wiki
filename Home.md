@@ -45,6 +45,7 @@ Joy:  <a href="http://joypeng.itch.io/cactus?secret=RGHAL7GCgEq6oANERvNyL7Ef7oI"
 
 Sarah: <a href="http://sarahepage.com/lego_city/lego_city.html">Lego City</a>
 
+Yunqi Zhou: <a href="http://zhouy546.itch.io/generate-city">generate city</a>
 # WEEK 7/8: finish your midterm project
 - scope as small as possible, then slowly add more!
 - if you have questions, ask in the class Slack (other students may have similar questions, or they can help you)
