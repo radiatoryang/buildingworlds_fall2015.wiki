@@ -35,6 +35,8 @@ Bryan: <a href="http://www.bbcollinsworth.com/games/CityMaker.html">The City of 
 
 Tyler: <a href="http://tylerhenry.com/buildingworlds/dusk_city/dusk_city.html">Dusk City</a>
 
+Yihan: <a href="http://lilh.itch.io/citybuilder">City Rebuilder</a>
+
 Lucy: <a href="http://b.parsons.edu/~bonnl287/someCity/someCity.html">This is a City</a>
 
 Geyao:  <a href="http://http://geyao.itch.io/citygenrator">Green City</a>
