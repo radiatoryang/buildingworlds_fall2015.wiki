@@ -35,8 +35,8 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 - Being in the World: the world is about experience / sensation / mood / attitude
 
 ### deliverable due next week:
-- a 1 paragraph (~50 words) description of your concept, and if you are working as a group, etc.
-- some sort of digital prototype in Unity
+- a 1 paragraph (~50 words) description of your concept... also, say if you are working as a group, and if you are sharing the project with any other classes, etc.
+- some sort of initial digital prototype in Unity, so that we have something to workshop next week
 
 ***
 add concept descriptions below here
