@@ -84,6 +84,9 @@ Sarah: <a href="http://sarahepage.com/lego_city/lego_city.html">Lego City</a>
 Karen <a href ="http://karenlorena.com/Building_Worlds/CityGen/CityGenerator.html" > City Generator </a>
 
 Yunqi Zhou: <a href="http://zhouy546.itch.io/generate-city">generate city</a>
+
+Roz <a href = "http://roz.itch.io/city-of-here">City of Here</a>
+
 # WEEK 7/8: finish your midterm project
 - scope as small as possible, then slowly add more!
 - if you have questions, ask in the class Slack (other students may have similar questions, or they can help you)
