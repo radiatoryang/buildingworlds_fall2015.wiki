@@ -54,6 +54,8 @@ Charles: My project is an exploration of homelessness and the continuous downwar
 
 Geyao: Phenomenology seeks through systematic reflection to determine the essential properties and structures of experience. With that theory, I will continue to do my midterm project. Letting users know how to play with the bricks by observing and playing with them. They will find that, although my game looks like Janga, they should play it in another way. To save the avatar with the changeless force, they should calculate the angles and where they should click on the bricks.   
 
+Weili: I will present a scene which mimics the form of Japanese zen garden view—looking out from a meditation room to a rock garden. Traditionally, this kind of environment is designed to be serene in order to facilitate meditation, which is mindful observation on a simple (but rich) matter (like breathing) with the ultimate goal of gaining wisdom—quite resembling the phenomenological approach of study. However, in my version of the garden view, every detail (the terrain of the rock garden, the texture of indoor surfaces, the lighting, etc.) is constantly changing, so that there cannot be two identical moments—reflecting the buddhist world view of impermanence. Therefore, a thorough observation on this zen garden and the indoor environment seems impossible to the human senses, and the audience have to choose one of the two mental decisions—try their best to embrace (to observe in our case) every present moment, or concede that the world is fundamentally agnostic.
+
 
 # WEEK 9: MAKE A CITY GENERATOR
 * lab instructions are here: https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-9,-city-generator-lab
