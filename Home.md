@@ -66,6 +66,8 @@ Sarah: I was very inspired by and interested in the idea of phenomenology and ho
 
 Joanna: For my final project, I want to create a couple of scenes for a “game” where the player plays a hotel maid that cleans up a room. The first level would focus on the mechanics of room-cleaning within a certain time limit and becoming familiar with the hotel room. As the player gets down the cleaning mechanics, they have time to explore and examine objects in the room. Every time the player goes into the room, it has been changed by the occupants and reveals new stories about their lives. Players can examine objects, but they have to return them to their same place and position in the room or else they will get reprimanded by management. Discovering experience through items draws from Ways of Seeing and the idea of objects as experience.
 
+Yunqi Zhou: I am going to making a gesture based experience by using Kniect. I want to use visual and audio to augment the haptic feeling in the game play. There is a object on the screen. So base on players gesture, player can deform and squeeze it. There are different sounds, whenever player touch the object. If player squeezed the object too much, that object will explode and the jelly will eject on the screen.(feel disgusting)
+
 # WEEK 9: MAKE A CITY GENERATOR
 * lab instructions are here: https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-9,-city-generator-lab
 * if you need a lot of help, ask Victoria, she has a copy of the full C# script and can give you hints about specific lines
