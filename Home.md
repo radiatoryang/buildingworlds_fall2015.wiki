@@ -48,6 +48,7 @@ Lucy: I will be exploring the worlds and planes of Druids. By looking at the wor
 
 Ralph:My project is on the idea of learned apparatus. It’s taking the idea of code and language as a learned skill, and applying a narrative layer to it. The documentary "Being in the World" is a precedent that talks about how to live in the world, and how humans experience and grow within it. But with my project, I want to take that idea, and use it to create a story of a world built from code. And having to use it in different, and creative ways in order to grow.     
 
+Charles: My project is an exploration of homelessness and the continuous downward spiral of imprisonment. It is based off of the various perceptions that occur when viewing the homeless — the real, the partial and the made up. We choose to soften our guilt through a layer of assumptions (the partial/made up) without truly knowing what it feels like to be homeless (the real). This is where the tables turn. After losing everything you find yourself under an unnamed bridge surrounded by objects. Do these objects have value to you? Is this your home? Are you safe? As these questions start to emerge you soon realize the bridge is all you have. Escaping becomes impossible and all you are left to do is — survive.
 
 
 # WEEK 9: MAKE A CITY GENERATOR
