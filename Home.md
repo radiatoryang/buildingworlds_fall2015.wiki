@@ -42,7 +42,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 add concept descriptions below here
 ***
 
-### Karen: As with Plato's allegory of the cave, the world that we inhabit is usually defined by our perception. Following this, I am creating a small world comprised of two trees and a ball. The trees will disappear as we approach them with the purpose of representing our perceptions. Most times things are not how we see them, we just choose to see them a certain way and go with that until shown otherwise. In this scenario, the ball helps us see what our eyes and sensations lie to us about. 
+## Karen: As with Plato's allegory of the cave, the world that we inhabit is usually defined by our perception. Following this, I am creating a small world comprised of two trees and a ball. The trees will disappear as we approach them with the purpose of representing our perceptions. Most times things are not how we see them, we just choose to see them a certain way and go with that until shown otherwise. In this scenario, the ball helps us see what our eyes and sensations lie to us about. 
    
   
 
