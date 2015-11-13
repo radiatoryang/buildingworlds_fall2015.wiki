@@ -46,7 +46,7 @@ Karen: As with Plato's allegory of the cave, the world that we inhabit is usuall
    
 Lucy: I will be exploring the worlds and planes of Druids. By looking at the world in another, magical way, they can see the connections and patterns between all life forms. Druids work to strengthen these bonds and cultivate the earth and the life of its environment. Certain trees and plants also have magical and healing capabilities, and druids can create teas and poultices from them as well as read the future from wands made of special woods. Druids can also weave patterns to travel to other planes – notably the Irish planes of Tir Na Nog (the land of the fae and the Tuatha De Danann) and Mag Mell (the pleasure plane, including the land of the dead). I will be focusing on the abilities Druids have on our own plane, centering on their altered perception of the world around us and the importance placed on the earth and its energy.
 
-     
+Ralph:My project is on the idea of learned apparatus. It’s taking the idea of code and language as a learned skill, and applying a narrative layer to it. The documentary "Being in the World" is a precedent that talks about how to live in the world, and how humans experience and grow within it. But with my project, I want to take that idea, and use it to create a story of a world built from code. And having to use it in different, and creative ways in order to grow.     
 
 
 
