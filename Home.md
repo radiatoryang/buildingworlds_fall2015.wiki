@@ -313,7 +313,7 @@ Geyao Zhang: <a href="http://geyao.itch.io/the-">The Temple</a>
 
 Karen Mercado: <a href= "http://karenlorena.com/Building_Worlds/Turntable/Turntable.html">Turntable</a>
 
-Weili Shi: [LOGO Build Brick](http://shiwl.itch.io/lego-piece?secret=KZmaerM4Pl6YU6chcErQbm1PweM)
+Weili Shi: [LEGO Build Brick](http://shiwl.itch.io/lego-piece?secret=KZmaerM4Pl6YU6chcErQbm1PweM)
 
 Joy: <a href= "http://joypeng.itch.io/object?secret=HTop7I6VDaVpab29njyH1P4Wfw"> cane and eyepatch </a>
 
