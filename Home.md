@@ -50,6 +50,8 @@ Ralph:My project is on the idea of learned apparatus. It’s taking the idea of 
 
 Charles: My project is an exploration of homelessness and the continuous downward spiral of imprisonment. It is based off of the various perceptions that occur when viewing the homeless — the real, the partial and the made up. We choose to soften our guilt through a layer of assumptions (the partial/made up) without truly knowing what it feels like to be homeless (the real). This is where the tables turn. After losing everything you find yourself under an unnamed bridge surrounded by objects. Do these objects have value to you? Is this your home? Are you safe? As these questions start to emerge you soon realize the bridge is all you have. Escaping becomes impossible and all you are left to do is — survive.
 
+Geyao: Phenomenology seeks through systematic reflection to determine the essential properties and structures of experience. With that theory, I will continue to do my midterm project. Letting users know how to play with the bricks by observing and playing with them. They will find that, although my game looks like Janga, they should play it in another way. To save the avatar with the changeless force, they should calculate the angles and where they should click on the bricks.   
+
 
 # WEEK 9: MAKE A CITY GENERATOR
 * lab instructions are here: https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-9,-city-generator-lab
