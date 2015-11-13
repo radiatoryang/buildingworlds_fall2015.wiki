@@ -68,6 +68,8 @@ Joanna: For my final project, I want to create a couple of scenes for a â€œgameâ
 
 Yunqi Zhou: I am going to making a gesture based experience by using Kniect. I want to use visual and audio to augment the haptic feeling in the game play. There is a object on the screen. So base on players gesture, player can deform and squeeze it. There are different sounds, whenever player touch the object. If player squeezed the object too much, that object will explode and the jelly will eject on the screen.(feel disgusting)
 
+Roz Paradis: In 2004, I started collecting postcard folders from the 1950s. I had no idea why I was doing this, but they fascinated me as documents and marketed memories of early american car travel. They have a surreal look to them as many of the photos are hand-painted and describe seemingly banal scenes of unknown small towns or landmark highways. For this project, I would like to draw on this collection for inspiration and choose multiple scenes to model and dimensionalize in Maya/Unity. It would be a driving game where as the more a road a driven on, the more the visual is distorted and morphed. This would be done through swapping CG models and modifying colors. 
+
 # WEEK 9: MAKE A CITY GENERATOR
 * lab instructions are here: https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-9,-city-generator-lab
 * if you need a lot of help, ask Victoria, she has a copy of the full C# script and can give you hints about specific lines
