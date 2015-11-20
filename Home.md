@@ -15,6 +15,14 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# WEEK 12-13: ITERATE ON FINAL PROJECTS
+- be ready to USER-TEST YOUR FINAL PROJECT NEXT CLASS!
+- reminder: no class next week (nov 27)
+
+***
+
+***
+
 # WEEK 10: INITIAL FINAL PROJECT PITCH + PROTOTYPE
 
 ### basic brief
