@@ -71,6 +71,8 @@ Roz Paradis: In 2004, I started collecting postcard folders from the 1950s. I ha
 
 Joy: We sense/understand the world by using our body/sense organ to observe the environment around us. I want to build a world that deconstruct human body to various organs and they will floating in a space. The world you see on the screen will change depend on which organ you pick.  
 
+Ben: For my final, I will be exploring some of what we've looked at in-class with phenomenology and how procedural generation can produce varied and textured experiences. The gameplay will be an endless obstacle course, racing through rooms organized and selectively populated procedurally. In support of the aesthetic side of the experience, I'll be furthering my midterm's first steps in Unity shaders, hopefully exploring more 3d oriented shader effects like lighting or volume, and using Unity's preferred shader language (I'd used the less supported GLSL previously).
+
 # WEEK 9: MAKE A CITY GENERATOR
 * lab instructions are here: https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-9,-city-generator-lab
 * if you need a lot of help, ask Victoria, she has a copy of the full C# script and can give you hints about specific lines
