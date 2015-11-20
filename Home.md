@@ -75,6 +75,8 @@ Ben: For my final, I will be exploring some of what we've looked at in-class wit
 
 Yunqi Zhou: For my final, I am going to make a multiplayer game(4 player). The theme for this game is ninja. So there are two teams, there goal is getting the scroll in the middle of the screen, then carry the scroll back to their base. There are several items that player can pick up. such as, sword, shuriken. Those item can help player to defend attacks or offend opponents.   
 
+Yihan Zhou: The artificial intelligence of machine is able to create the illusion of it could think as a human being. It is also interesting considering the artificial intelligence is indeed the master piece of human mind. I’m very interested in the Turing test and the Coffeehouse Conversations we have approached during the class. So the final project would be focusing on a further exploration of Turing test by creating a scene with two interactive characters floating in the environment. The gameplay will be controlling one character for avoiding harm for the other. With two characters in the world, one character will be controlled by user, the other will be controlled by program which will also influenced by the movement of the other. For the aesthetics, I would try to learn more about lighting in Unity for creating a paper-made effect.
+
 # WEEK 9: MAKE A CITY GENERATOR
 * lab instructions are here: https://github.com/radiatoryang/buildingworlds_fall2015/wiki/WEEK-9,-city-generator-lab
 * if you need a lot of help, ask Victoria, she has a copy of the full C# script and can give you hints about specific lines
