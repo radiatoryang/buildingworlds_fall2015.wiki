@@ -15,6 +15,12 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# WEEK 14: WORK ON YOUR PROJECT!!! AHHHHH
+- we will user-test again next week
+- next week: post-processing in Unity
+
+***
+
 # WEEK 12-13: ITERATE ON FINAL PROJECTS
 - be ready to USER-TEST YOUR FINAL PROJECT NEXT CLASS!
 - reminder: no class next week (nov 27)
