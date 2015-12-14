@@ -15,6 +15,38 @@ for example:
 DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ***
 
+# WEEK 15 / FINAL CLASS INFO:
+
+### last day of class, project demo = 12/18
+- we will look at each others projects and discuss them
+- Robert will bring some pizza
+- (OPTIONAL) feel free to bring a school-appropriate snack or beverage to share with the class (e.g. no hard liquor or, like, cocaine cookies)
+
+### final deliverable due a week after last day of class = 12/25
+
+### final deliverable: (turn this in on class github)
+- link to a webpage that documents your project (e.g. your blog, a tumblr, itch.io, a random HTML page on your webserver or dropbox, whatever!)... this project page needs to have:
+
+1) project title, name of person who made it (nickname is ok)
+
+2) 1 paragraph (50-100 words) text description (what is it? why did you choose this concept? etc.)
+
+3) 1 paragraph (50-100 words) connection to one of the philosophy readings we did in this class
+
+4) 1+ screenshot / image / photo / or video
+
+5) a link to a playable copy of it (webplayer, or windows/osx standalone ZIP files)
+
+***
+ADD LINKS TO FINAL PROJECT PAGES BELOW
+***
+         
+          
+        
+        
+***
+***
+
 # WEEK 14: WORK ON YOUR PROJECT!!! AHHHHH
 - we will user-test again next week
 - next week: post-processing in Unity
