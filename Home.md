@@ -41,7 +41,7 @@ DO NOT DELETE YOUR CLASSMATES HOMEWORK??? THANKS
 ADD LINKS TO FINAL PROJECT PAGES BELOW
 ***
          
-<a href="http://karenlorena.com/Building_Worlds/Final/Final.html">Karen Mercado</a>         
+<a href="http://karenlorena.com/Building_Worlds/Final/Final.html">Karen (Playable version) </a>  // <a href="https://github.com/merck522/Lumberjack  ">Github</a>     
         
         
 ***
