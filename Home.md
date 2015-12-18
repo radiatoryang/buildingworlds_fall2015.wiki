@@ -42,9 +42,6 @@ ADD LINKS TO FINAL PROJECT PAGES BELOW
 ***
          
 <a href="http://karenlorena.com/Building_Worlds/Final/Final.html">Karen (Playable version) </a>  // <a href="https://github.com/merck522/Lumberjack  ">Github</a>     
-
-Lucy: <a href="http://b.parsons.edu/~bonnl287/Druids/Druids.html">Druidry</a>
-Though the standalone is a much better format.
         
         
 ***
