@@ -45,7 +45,7 @@ ADD LINKS TO FINAL PROJECT PAGES BELOW
         
 <a href="http://zhouy546.itch.io/buliding-world-final">YunqizhouFinal </a>   
 
-Lucy: <a href="b.parsons.edu/~bonnl287/Druids/druids.html">Druidry</a>
+Lucy: Druidry <a href="b.parsons.edu/~bonnl287/Druids/druids.html">Webplayer</a> and <a href="http://eyeheartlucy.tumblr.com/post/135539330248/druidry-druidry-is-a-3d-experience-based-around">blog post</a>. Drive link forthcoming with the standalone build.
 ***
 ***
 
