@@ -44,6 +44,8 @@ ADD LINKS TO FINAL PROJECT PAGES BELOW
 <a href="http://karenlorena.com/Building_Worlds/Final/Final.html">Karen (Playable version) </a>  // <a href="https://github.com/merck522/Lumberjack  ">Github</a>     
         
 <a href="http://zhouy546.itch.io/buliding-world-final">YunqizhouFinal </a>   
+
+Lucy: <a href="b.parsons.edu/~bonnl287/Druids/druids.html">Druidry</a>
 ***
 ***
 
