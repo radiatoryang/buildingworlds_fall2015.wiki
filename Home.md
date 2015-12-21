@@ -133,6 +133,8 @@ Yihan Zhou:  The artificial intelligence of machine is able to create the illusi
 add links to city builders below
 ***
 
+Ralph: <a href="http://reidodesign.co/up/BW/ic/web_player.html">Green City</a>
+
 Eliana: <a href="http://elianafeg.itch.io/spiralcity">Spiral City</a>
 
 Joanna: <a href="http://jochin.itch.io/minimalist-sprawl">Minimalist Sprawl</a>
