@@ -47,7 +47,7 @@ ADD LINKS TO FINAL PROJECT PAGES BELOW
 
 Lucy: Druidry <a href="b.parsons.edu/~bonnl287/Druids/druids.html">Webplayer</a> and <a href="http://eyeheartlucy.tumblr.com/post/135539330248/druidry-druidry-is-a-3d-experience-based-around">blog post</a>. Drive link forthcoming with the standalone build.
 
-Weili: http://shi-weili.com/impermanent-zen-garden/
+Weili: [Impermanent Zen Garden](http://shi-weili.com/impermanent-zen-garden/)
 
 Ralph: <a href="http://reidodesign.co/up/BW/final/output.html">Scriptonaut!!</a> Blog post soon
 
@@ -187,7 +187,7 @@ Joanna: <a href="http://jochin.itch.io/sense-of-privilege">Sense of Privilege</a
 
 Geyao: <a href="http://geyao.itch.io/saveeddard">Save Eddard !</a>
 
-Weili: [Willow and Flowers](http://shiwl.itch.io/willow-and-flowers)
+Weili: [Willow and Flowers](http://shi-weili.com/willow-and-flowers/)
 
 Ben: <a href="http://benmirath.itch.io/building-worlds-midterm2">Colorful Abyss</a>   
 
