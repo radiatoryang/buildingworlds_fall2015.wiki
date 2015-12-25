@@ -65,6 +65,8 @@ Ben - Plane Shift: <a href="http://benmirath.itch.io/plane-shift">Web Player Bui
 
 Sarah <a href="http://sarahepage.com/final/final.html">Dam or Drought?</a>
 
+Charles: HoboLand <a href="https://dl.dropboxusercontent.com/u/106193218/HoboLand/HoboLand.html">Webplayer</a> and <a href="http://csaidel.tumblr.com/post/135934023034/hoboland-hoboland-is-an-exploration-of">blog post</a>. 
+
 ***
 ***
 
