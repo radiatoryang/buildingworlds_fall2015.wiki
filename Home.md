@@ -63,6 +63,7 @@ Joanna + Bryan <a href="https://github.com/bbcollinsworth/theHotelGame/">ROOM 12
 
 Ben - Plane Shift
 <br/><a href="http://benmirath.itch.io/plane-shift">Web Player Build</a>
+<br/><a href="https://www.dropbox.com/sh/8c8zegj36kwubja/AADPsTSn2OogOOPf_Nu4p_Vsa?dl=0">Standalone Build</a>
 <br/><a href="https://github.com/benmirath/PlaneShift">Project Repository</a>
 
 ***
