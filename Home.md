@@ -62,8 +62,8 @@ Roz <a href="http://roz.itch.io/rummage1">Rummage</a>
 Joanna + Bryan <a href="https://github.com/bbcollinsworth/theHotelGame/">ROOM 1206</a>
 
 Ben - Plane Shift
-<a href="http://benmirath.itch.io/plane-shift">Web Player Build</a>
-<a href="https://github.com/benmirath/PlaneShift">Project Repository</a>
+<br/><a href="http://benmirath.itch.io/plane-shift">Web Player Build</a>
+<br/><a href="https://github.com/benmirath/PlaneShift">Project Repository</a>
 
 ***
 ***
