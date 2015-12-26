@@ -361,6 +361,8 @@ Yihan: <a href="http://lilh.itch.io/dance-as-you-wish">Dream Dancer </a>
 
 Roz: <a href = "http://roz.itch.io/plantparty">Plant Party</a>
 
+Weili: [LEGO Dance-off](http://shiwl.itch.io/lego-dance-off)
+
 # WEEK 3 homework
 
 ### MAYA NOTES:
