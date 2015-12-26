@@ -69,7 +69,7 @@ Charles: HoboLand <a href="https://dl.dropboxusercontent.com/u/106193218/HoboLan
 
 Tyler: <a href="http://www.tylerhenry.com/memoriam/">Memoriam<a/>
 
-Eliana: <a href="http://www.elianafeng.com"> Subway Journey Game and Description </a>
+Eliana: <a href="http://www.elianafeng.com"> Subway Journey Game and Description </a> </br>
         <a href="http://elianafeg.itch.io/subway-journey-eliana-feng"> Subway Journey Game Only </a>
 
 ***
